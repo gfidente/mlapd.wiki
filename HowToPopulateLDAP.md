@@ -49,4 +49,4 @@ mgrpRFC822MailMember: email@foo.bar
 mgrpRFC822MailMember: gfidente@example.com
 ```
 
-The **mgrpAllowedDomain** attribute contains the policy which MLAPD will use to define who are the authorized submitters for the list. The value **internals** is in fact a keyword, see [HowToDeployMLAPD](HowToDeployMLAPD.md)
+The **mgrpAllowedDomain** attribute contains the policy which MLAPD will use to define who are the authorized submitters for the list. The value **internals** is in fact a keyword.
